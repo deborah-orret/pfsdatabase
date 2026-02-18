@@ -1,0 +1,12 @@
+{
+  "name": "mentor-project",
+  "version": "1.0.0",
+  "description": "Simple CSV loader project for interns",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "csv-parser": "^3.0.0"
+  }
+}
