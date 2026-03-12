@@ -36,3 +36,17 @@ async function loadData() {
 }
 
 loadData();
+
+function return_feeder_school(feeder_school) {
+//code here string name school send back students who go to school
+  let students_from_school = [];
+  for (let i = 0; i < database.mentees.length; i++) {
+
+    let student = database.mentees[i];
+    if (student.feeder_school === feeder_school) {
+      students_from_school.push(student.name);
+    }
+}
+return students_from_school;
+}
+console.log(return_feeder_school("Jackson"))
