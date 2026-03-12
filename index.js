@@ -49,4 +49,4 @@ function return_feeder_school(feeder_school) {
 }
 return students_from_school;
 }
-
+console.log(return_feeder_school("Jackson"))
